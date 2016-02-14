@@ -6,11 +6,11 @@
 * Texture loading (PNG, 1-3-4 channels, supports wrapping and clamping)
 * Line drawing (using Bresenham’s line drawing algorithm)
 * Wireframe drawing for triangular faces
+* Triangles rasterization
+* Z-buffer
 
 ###To do
-* Triangles rasterization
 * Back faces culling
-* Z-buffer
 * Projection matrix
 * View and world matrices
 * Shaders (vertex, fragment)
