@@ -8,11 +8,12 @@
 * Wireframe drawing for triangular faces
 * Triangles rasterization
 * Z-buffer
+* View and world matrices
 
 ###To do
-* Back faces culling
 * Projection matrix
-* View and world matrices
+* Primitives clipping
+* Back faces culling
 * Shaders (vertex, fragment)
 * Multi pass (for AO (SSAO or pre-computation), shadow maps, deferred shading)
 * ...
